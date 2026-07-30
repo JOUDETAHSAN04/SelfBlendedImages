@@ -8,3 +8,9 @@
 *.h5
 
 
+
+weights/
+data/
+*.tar
+*.mp4
+.ipynb_checkpoints/
